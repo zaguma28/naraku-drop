@@ -1,0 +1,17 @@
+{
+  "name": "NARAKU DROP - 3D Cube Puzzle",
+  "short_name": "NARAKU DROP",
+  "description": "奈落（底の見えない穴）にブロックを落とす、3D落ち物パズル。",
+  "lang": "ja",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#04030f",
+  "theme_color": "#04030f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
