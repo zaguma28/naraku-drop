@@ -1,6 +1,6 @@
 // NARAKU DROP Service Worker
 // CACHE名は本体のVERSIONと揃える（版を上げたらここも上げること）
-const CACHE = 'naraku-drop-v0.20';
+const CACHE = 'naraku-drop-v0.30';
 const ASSETS = [
   './',
   './index.html',
